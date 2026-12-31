@@ -1,0 +1,14 @@
+Attributes_FA = {
+	Attributes_Type_None = "هیچی",
+	Attributes_Type_Quality = "کیفیت",
+	Attributes_Type_Durability = "دوام",
+	Attributes_Type_WoodWetness = "خیس بودن چوب",
+	Attributes_Type_Uses = "مصرفا",
+	Attributes_Type_DurabilityOnUse = "دوام موقع مصرف",
+	Attributes_Type_CraftedBy = "ساخته‌شده توسط",
+	Attributes_Type_MetalType = "جنس فلز",
+	Attributes_Type_WoodType = "جنس چوب",
+	Attributes_Type_ContainsWood = "چوب داره",
+	Attributes_Type_ContainsMetal = "فلز داره",
+	Attributes_TooltipOverride_Durability = "دوام و مصرفا",
+}

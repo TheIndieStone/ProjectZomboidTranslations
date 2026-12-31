@@ -1,0 +1,13 @@
+BodyParts_FA = {
+	BODYPART_PELVIS = "لگن",
+	BODYPART_SPINE = "ستون فقرات",
+	BODYPART_HEAD = "سر",
+	BODYPART_LEFT_UPPER_LEG = "ران چپ",
+	BODYPART_LEFT_LOWER_LEG = "ساق چپ",
+	BODYPART_RIGHT_UPPER_LEG = "ران راست",
+	BODYPART_RIGHT_LOWER_LEG = "ساق راست",
+	BODYPART_LEFT_UPPER_ARM = "بازوی چپ",
+	BODYPART_LEFT_LOWER_ARM = "ساعد چپ",
+	BODYPART_RIGHT_UPPER_ARM = "بازوی راست",
+	BODYPART_RIGHT_LOWER_ARM = "ساعد راست",
+}

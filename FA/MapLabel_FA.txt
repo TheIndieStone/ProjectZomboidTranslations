@@ -1,0 +1,16 @@
+MapLabel_FA = {
+	MapLabel_Brandenburg = "براندنبرگ",
+	MapLabel_EchoCreek = "جویبار پژواک",
+	MapLabel_Ekron = "اکرون",
+	MapLabel_FallasLake = "دریاچه فالاس",
+	MapLabel_Irvington = "ایروینگتون",
+	MapLabel_Louisville = "لویی‌ویل",
+	MapLabel_MarchRidge = "یال مارس",
+	MapLabel_Muldraugh = "مولدراف",
+	MapLabel_Riverside = "لب رود",
+	MapLabel_Rosewood = "چوب گل سرخ",
+	MapLabel_WestPoint = "نقطه غربی",
+	MapLabel_OhioRiver = "رود اوهایو",
+	MapLabel_SaltRiver = "رود نمک",
+	MapLabel_ValleyStation = "ایستگاه دره",
+}

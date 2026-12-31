@@ -1,0 +1,13 @@
+EvolvedRecipeName_FA = {
+	Base.CannedBologneseOpen = "بولونز",
+	Base.CannedCarrotsOpen = "هویج",
+	Base.CannedChiliOpen = "چیلی",
+	Base.CannedCornOpen = "ذرت",
+	Base.CannedCornedBeefOpen = "گوشت نمک‌سود",
+	Base.CannedPeasOpen = "نخودفرنگی",
+	Base.CannedPotatoOpen = "سیب‌زمینی",
+	Base.CannedSardinesOpen = "ساردین",
+	Base.CannedTomatoOpen = "گوجه‌فرنگی",
+	Base.SalamiSlice = "سالامی",
+	Base.Teabag2 = "چای",
+}
