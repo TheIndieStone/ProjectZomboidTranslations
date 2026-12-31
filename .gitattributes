@@ -38,3 +38,5 @@ _TVRADIO_TRANSLATIONS/*PTBR.txt text working-tree-encoding=cp1252 encoding=utf-8
 */credits.txt text working-tree-encoding=utf-8 encoding=utf-8
 */language.txt text working-tree-encoding=utf-8 encoding=utf-8
 */Translated by.txt text working-tree-encoding=utf-8 encoding=utf-8
+FA/*.txt text working-tree-encoding=utf-8 encoding=utf-8,
+FA/**/*.txt text working-tree-encoding=utf-8 encoding=utf-8,

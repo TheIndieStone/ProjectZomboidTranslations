@@ -1,0 +1,3 @@
+Credits_Translator_FA = {
+	Translator = "سعید تهمتن",
+}
